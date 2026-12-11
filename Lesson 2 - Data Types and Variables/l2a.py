@@ -10,7 +10,7 @@ print("Tell me a number of seconds and I will tell you how many hours, minutes a
 a = int(input("Enter a number: "))
 
 hours = a // 3600
-minutes = (a - hours * 3600) // 60
-seconds = (a - hours * 3600 - minutes* 60) 
+minutes = (a % 3600) // 60
+seconds = (a % 60) 
 
 print(f"{a} seconds are {hours} hours, {minutes} minutes, {seconds} seconds.")
